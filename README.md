@@ -88,9 +88,14 @@ complex, production-grade solutions.
 </td>
 <td align="center">
 
+
+
 <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,notion&perline=5" alt="Tools" />
 
 </td>
 </tr>
 </table>
 
+<!-- This is extra information that make no sense, copied from the source repository to make this profile -->
+<!-- BNN: V32FQT6OB46DO7AL -->
+<!-- B1G: TKAFRYEE2RGW7M3G -->
